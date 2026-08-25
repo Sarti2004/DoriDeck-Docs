@@ -1,5 +1,8 @@
 # DoriDeck-Docs
 
+> This GitHub repository has moved to a new location.  
+>Please use the new repository here: [https://github.com/Sarti2004/DoriDeck](https://github.com/Sarti2004/DoriDeck)
+
 ## Why use DoriDeck?
 
 It lets you run Dorico commands, recorded macros, action sequences, and custom Lua code with a button press. The goal is simple: spend less time digging through menus or remembering shortcuts, and more time working on the music.
